@@ -94,7 +94,9 @@ _Deadlines_
 
 _Important_
 
-Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress report.  To demonstrate progress, you would normally push source code experiments into your remote repository but you may also report progress by pushing your research notes.  Your code does not need to run.  Push your work regularly into your remote repository in whatever state it is in.
+Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress report.  To demonstrate progress, you would normally push source code experiments into your remote repository but you may also report progress by pushing your research notes.
+
+Your code does not need to run.  Push your work regularly into your remote repository in whatever state it is in.
 
 ## Course Grade Calculation
 
