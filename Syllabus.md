@@ -61,9 +61,9 @@ You can change the project description in each email submission to reflect chang
 
 ## Progress Reports
 
-* Send progress reports to me at dturner@csusb.edu.
-* Include your project description in every email you send to me.
-* Briefly describe what you did since your last email.
+* Use email to report progress on the core assignments and the project assignment.
+* Send progress reports to dturner@csusb.edu.
+* If you are reporting progress on the project, include your project description in the email.
 * Include a link to your source code repository in every email.
 
 | Email subject heading |  Deadline  | Points |
