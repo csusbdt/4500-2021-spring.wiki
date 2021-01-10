@@ -118,7 +118,7 @@ and then use the following scale to assign a letter grade.
 
 ## Readability Criteria for Source Code
 
-Program readability is important because real­-world programs are read over and over again in the process of fixing bugs and adding new functionality.  I will evaluate the readability of your code according to the following set of criteria.
+Program readability is important because code is read over and over again in the process of fixing bugs and adding new functionality.  The following is a description of the criteria I use for my own development projects.
 
 | Criterion | Description |
 |-----------|-------------|
