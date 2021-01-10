@@ -57,19 +57,19 @@ Software development is a creative process. Develop your creativity by coming up
 that is meaningful to you.
 
 Include your project description in each email that you send to me.
-You can modify the project description in each email submission to reflect changes to your learning goals.
-In all cases, you must maintain source code in a repository that I can access,
+You can change the project description in each email submission to reflect changes to your goals.
+In all cases, maintain source code in a repository that I can access.
 
 ## Progress Reports
 
-There are 8 progress reports that you need to submit for this course.
+There are 8 progress report emails that you need to submit for this course.
 
 _Submission Instructions_
 
 * Submissions are done by email to dturner@csusb.edu.
 * Include your project description in every progress report email you send to me.
 * Briefly describe what you did since your last email.
-* Include a link to your source code repository in __every__ email.
+* Include a link to your source code repository in every email.
 
 _Deadlines_
 
