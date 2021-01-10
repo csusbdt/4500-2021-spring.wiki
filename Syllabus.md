@@ -39,7 +39,7 @@ In your description, you can provide fewer or more details than shown in the exa
 
 __Video game with cloud-based game saves (example project)__
 
-1) _Game with scenes._  Create a Unity app within a Firebase project and construct a simple game comprised of multiple scenes. The game can be trivial, like having the user click a button to go to the next scene.
+1) _Game with scenes._  Create a Unity app within a Firebase project and construct a simple game comprised of multiple scenes. Each scene contains a button. When the user clicks the button, they go to the next scene.  When on the last scene, the button returns them to the first scene.
 1) _Login._ Use Firebase authentication to require that users login to play the game.
 1) _Cloud-based game saves._ Use Cloud Firestore to store the name of the scene the user is currently in.  When the user restarts the game, they should be placed in the scene from which they last exited the game.
 1) _Refactor and extend._ Refactor and extend the game throughout the remainder of the semester.
