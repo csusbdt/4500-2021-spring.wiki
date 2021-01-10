@@ -49,7 +49,7 @@ Here are some other examples of projects:
 * Partial implementation of a single-player video game that does not make use of the internet.
 * A Web app or mobile app to support a business.
 * Research and experimentation to help with an app you are responsible for at work.
-* Research and experimentation with technologies you find interesting, such as virtual reality, React, Node.js, Laravel, Heroku, Facebook, etc.
+* Research and experimentation with technologies you find interesting, such as progressive web apps, virtual reality, React, Node.js, Laravel, Heroku, Facebook, etc.
 * A multi-platform demonstration that lets users interact with application state from a web browser and from an Android or iOS app.
 * Experimentation with internet-connected devices other than phones and computers.
 
