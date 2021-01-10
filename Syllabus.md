@@ -11,13 +11,6 @@ Office hours        : Send me an email if you have personal questions.
 * Develop mobile, cloud-based or web-based app design and development skills.
 * Learn about cross and multi-platform issues and virtual reality and social network concepts.
 
-<!--
-## Discord
-
-I will regularly make myself available on Discord to answer questions.
--->
-<!-- [Click here to join the Discord server.](https://discord.gg/RntNse4) -->
-
 ## Core Assignments
 
 The following assignments can be completed by searching for relevant documentation, tutorials and articles.
@@ -37,6 +30,7 @@ The following assignments can be completed by searching for relevant documentati
 ## Project Assignment
 
 For this course you define your own research and development project.
+
 You can change your project along the way so if you don't know exactly what you want to do
 at the beginning of the course it's not a problem.
 
