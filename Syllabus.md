@@ -144,6 +144,7 @@ Program readability is important because real­-world programs are read over and
 | Spelling | Are user-defined identifiers free of spelling errors? Are comments and other documentation free of spelling and grammatical errors? |
 | Maximum specificity | Are there conditional expressions that can be made more specific?<br><br>example: x === -1 is more specific than x < 0<br><br>This criterion is similar to _narrow scope_ but I put it last because I prefer to violate this rule sometimes. |
 | No warnings | Does your IDE and other build tools report warnings? Never ignore a warning and resist disabling warnings.  Disable only specific warnings that you are 100% sure can not be fixed reasonably in another way.  Warnings will save you a lot of time. |
+| no workarounds | Does your code include workarounds for errors that you couldn't fully understand? If you believe something you wrote should work but doesn't, discover the source of the error rather than coding around it. |
 
 ## Academic Integrity
 
