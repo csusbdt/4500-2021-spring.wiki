@@ -60,9 +60,11 @@ Here are some other examples of projects:
 * A multi-platform demonstration that lets users interact with application state from a web browser and from an Android or iOS app.
 * Experimentation with internet-connected devices other than phones and computers.
 
+Software development is a creative process. Develop your creativity by coming up with a project
+that is meaningful to you.
+
 Include your project description in each email that you send to me.
 You can modify the project description in each email submission to reflect changes to your learning goals.
-
 In all cases, you must maintain source code in a repository that I can access,
 
 ## Progress Reports
@@ -72,26 +74,22 @@ There are 8 progress reports that you need to submit for this course.
 _Submission Instructions_
 
 * Submissions are done by email to dturner@csusb.edu.
-* Do not send attachments.  Keep it brief and write it up directly in the email.
 * Include your project description in every progress report email you send to me.
-* Briefly describe what you did since your last progress report.
+* Briefly describe what you did since your last email.
 * Include a link to your source code repository in __every__ email.
-* If your work is a running system that I can access in a web browser, include a link to it.
-* If your running system has a login function, include a username and password that I can use to login.
-* Progress report deadlines and point values are as follows.
 
 _Deadlines_
 
-| Email              |  Deadline  | Points |
-|--------------------|------------|:------:|
-| Progress Report 1  |   Feb 4    |   8    |
-| Progress Report 2  |   Feb 18   |   8    |
-| Progress Report 3  |   Mar 4    |   8    |
-| Progress Report 4  |   Mar 18   |   8    |
-| Progress Report 5  |   Apr 1    |   8    |
-| Progress Report 6  |   Apr 15   |   8    |
-| Progress Report 7  |   Apr 29   |   8    |
-| Progress Report 8  |   May 13   |   8    |
+| Email subject heading |  Deadline  | Points |
+|-----------------------|------------|:------:|
+| Progress Report 1     |   Feb 4    |   8    |
+| Progress Report 2     |   Feb 18   |   8    |
+| Progress Report 3     |   Mar 4    |   8    |
+| Progress Report 4     |   Mar 18   |   8    |
+| Progress Report 5     |   Apr 1    |   8    |
+| Progress Report 6     |   Apr 15   |   8    |
+| Progress Report 7     |   Apr 29   |   8    |
+| Progress Report 8     |   May 13   |   8    |
 
 Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress report.  To demonstrate progress, you would normally push source code experiments into your remote repository but you may also report progress by pushing your research notes.
 
