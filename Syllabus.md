@@ -55,8 +55,7 @@ and you must submit progress reports that reference changes to the files and fol
 
 _How do I define my own project?_
 
-You can use the way I described the Firebase project assignment as follows as a template to describe your own project.
-Include your project description in every progress report email you send to me.
+In the following section I describe a Firebase project.  Use my description as a template to define your own project and include your project description in every progress report email you send to me.
 
 ## Firebase Project Assignment
 
