@@ -37,12 +37,12 @@ The following assignments can be completed by searching for relevant documentati
 ## Project Assignment
 
 For this course you define your own research and development project.
-Your course grade will be based on 8 emails you send to me that report your progress on this project.
 You can change your project along the way so if you don't know exactly what you want to do
 at the beginning of the course it's not a problem.
 
 The following is an example description of a possible project.
 You can use this as a template to describe your project.
+In your description, you can provide fewer or more details than shown in the example.
 
 __example project: Video game with cloud-based game saves__
 
