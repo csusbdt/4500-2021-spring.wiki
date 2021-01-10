@@ -54,7 +54,7 @@ Here are some other examples of projects:
 * Experimentation with internet-connected devices other than phones and computers.
 
 Software development is a creative process. Develop your creativity by coming up with a project
-that is meaningful to you.
+that is meaningful to you and that is realistic given your current skill level and the time you expect to have available throughout the semester.  (Software developers are notorious for underestimating the amount of time needed to complete projects.)
 
 Include your project description in each email that you send to me.
 You can change the project description in each email submission to reflect changes to your goals.
