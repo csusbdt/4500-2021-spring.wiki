@@ -64,7 +64,6 @@ Include your project description in each email that you send to me.
 You can modify the project description in each email submission to reflect changes to your learning goals.
 
 In all cases, you must maintain source code in a repository that I can access,
-and your progress report emails need to reference changes to the files and folders in your repository that demonstrate continuous progress.
 
 ## Progress Reports
 
@@ -93,8 +92,6 @@ _Deadlines_
 | Progress Report 6  |   Apr 15   |   8    |
 | Progress Report 7  |   Apr 29   |   8    |
 | Progress Report 8  |   May 13   |   8    |
-
-_Important_
 
 Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress report.  To demonstrate progress, you would normally push source code experiments into your remote repository but you may also report progress by pushing your research notes.
 
