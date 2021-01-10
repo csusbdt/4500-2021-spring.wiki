@@ -71,15 +71,15 @@ There are 8 progress reports that you need to submit for this course.
 _Submission Instructions_
 
 * Submissions are done by email to dturner@csusb.edu.
-* Do not send attachments.  Just write it up directly in the email.
+* Do not send attachments.  Keep it brief and write it up directly in the email.
 * Include your project description in every progress report email you send to me.
 * Briefly describe what you did since your last progress report.
 * Include a link to your source code repository in __every__ email.
 * If your work is a running system that I can access in a web browser, include a link to it.
-* If your running system has a login function, include instructions that I can follow to login.
+* If your running system has a login function, include a username and password that I can use to login.
 * Progress report deadlines and point values are as follows.
 
-_Submission Windows_
+_Deadlines_
 
 | Email              |  Deadline  | Points |
 |--------------------|------------|:------:|
@@ -94,7 +94,7 @@ _Submission Windows_
 
 _Important_
 
-Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress report.  To demonstrate progress, you would normally push source code experiments into your remote repository but you may also report progress by pushing your research notes.  Code that you submit does not need to be complete or run without errors.
+Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress report.  To demonstrate progress, you would normally push source code experiments into your remote repository but you may also report progress by pushing your research notes.  Your code does not need to run.  Push your work regularly into your remote repository in whatever state it is in.
 
 ## Course Grade Calculation
 
