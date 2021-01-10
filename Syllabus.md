@@ -78,29 +78,24 @@ _Submission Instructions_
 * Include a link to your source code repository in __every__ email.
 * If your work is a running system that I can access in a web browser, include a link to it.
 * If your running system has a login function, include instructions that I can follow to login.
-* Progress report submission windows and point values are as follows.
-* __I will not accept late submissions of progress reports.__
+* Progress report deadlines and point values are as follows.
 
 _Submission Windows_
 
-| Email              |  Submission Window  | Points |
-|--------------------|---------------------|:------:|
-| Progress Report 1  |    Jan 25 to Feb 8  |    8   |
-| Progress Report 2  |    Feb 9 to Feb 22  |    8   |
-| Progress Report 3  |    Feb 23 to Mar 8  |    8   |
-| Progress Report 4  |    Mar 9 to Mar 22  |    8   |
-| Progress Report 5  |    Mar 23 to Apr 5  |    8   |
-| Progress Report 6  |    Apr 6 to Apr 19  |    8   |
-| Progress Report 7  |    Apr 20 to May 3  |    8   |
-| Progress Report 8  |    May 4 to May 17  |    8   |
+| Email              |  Deadline  | Points |
+|--------------------|------------|:------:|
+| Progress Report 1  |   Feb 4    |   8    |
+| Progress Report 2  |   Feb 18   |   8    |
+| Progress Report 3  |   Mar 4    |   8    |
+| Progress Report 4  |   Mar 18   |   8    |
+| Progress Report 5  |   Apr 1    |   8    |
+| Progress Report 6  |   Apr 15   |   8    |
+| Progress Report 7  |   Apr 29   |   8    |
+| Progress Report 8  |   May 13   |   8    |
 
 _Important_
 
 Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress report.  To demonstrate progress, you would normally push source code experiments into your remote repository but you may also report progress by pushing your research notes.  Code that you submit does not need to be complete or run without errors.
-
-_Advice_
-
-Submit reports at the start of their submission windows.
 
 ## Course Grade Calculation
 
