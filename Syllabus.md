@@ -58,7 +58,6 @@ that is meaningful to you.
 
 Include your project description in each email that you send to me.
 You can change the project description in each email submission to reflect changes to your goals.
-In all cases, maintain source code in a repository that I can access.
 
 ## Progress Reports
 
