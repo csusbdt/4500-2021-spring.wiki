@@ -35,7 +35,6 @@ You can change your project along the way so if you don't know exactly what you 
 at the beginning of the course it's not a problem.
 
 The following is an example description of a possible project.
-You can use this as a template to describe your project.
 In your description, you can provide fewer or more details than shown in the example.
 
 __Video game with cloud-based game saves (example project)__
