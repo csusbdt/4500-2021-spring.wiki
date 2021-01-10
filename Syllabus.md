@@ -44,7 +44,7 @@ The following is an example description of a possible project.
 You can use this as a template to describe your project.
 In your description, you can provide fewer or more details than shown in the example.
 
-__example project: Video game with cloud-based game saves__
+__Video game with cloud-based game saves (example project)__
 
 1) _Firebase Unity App._  Create a Unity app within a Firebase project and construct a simple game comprised of multiple scenes.
 1) _Firebase Authentication._ Use Firebase authentication to require that users login to play the game.
