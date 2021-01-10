@@ -36,33 +36,35 @@ The following assignments can be completed by searching for relevant documentati
 
 ## Project Assignment
 
-You have the option of completing the Firebase Project Assignment (defined below)
-or defining your own alternative research and development project (defined by you).
-Here are some examples of alternative projects:
+For this course you define your own research and development project.
+Your course grade will be based on 8 emails you send to me that report your progress on this project.
+You can change your project along the way so if you don't know exactly what you want to do
+at the beginning of the course it's not a problem.
 
-* A video game that makes use of the internet in some way, such as game saves, downloadable content, social media integration, multiplayer, etc.  It can be a game implemented as a Web app, a mobile app or as a desktop app built with a game engine such as Unity, Unreal Engine, GameMaker, etc.
-* A single-player video game that does not make use of the internet.
+The following is an example description of a possible project.
+You can use this as a template to describe your project.
+
+__example project: Video game with cloud-based game saves__
+
+1) _Firebase App._  Create a Unity app within a Firebase project and construct a simple game comprised of multiple scenes.
+1) _Firebase Authentication._ Use Firebase authentication to require that users login in order to play the game.
+1) _Cloud Firestore._ Use Cloud Firestore to store the name of the scene the user is currently in.  When the user restarts the game, they should be placed in scene from which they last exited the game.
+1) _App._ Continue to extend and improve the game throughout the remainder of the semester.
+
+Here are some other examples of projects:
+
+* Partial implementation of a single-player video game that does not make use of the internet.
 * A Web app or mobile app to support a business.
-* Research and experimentation to help with a Web app or mobile app you are responsible for at work.
+* Research and experimentation to help with an app you are responsible for at work.
 * Research and experimentation with technologies you find interesting, such as virtual reality, React, Node.js, Laravel, Heroku, Facebook, etc.
 * A multi-platform demonstration that lets users interact with application state from a web browser and from an Android or iOS app.
 * Experimentation with internet-connected devices other than phones and computers.
-* Something else that you want to do.
 
-If you want to define your own project, you should email me a description of what you propose to do.
-If I accept your proposal, you're good to go.  However, you must still maintain source code in a repository that I can access,
-and you must submit progress reports that reference changes to the files and folders in your repository that demonstrate continuous progress.
+Include your project description in each email that you send to me.
+You can modify the project description in each email submission to reflect changes to your learning goals.
 
-_How do I define my own project?_
-
-In the following section I describe a Firebase project.  Use my description as a template to define your own project and include your project description in every progress report email you send to me.
-
-## Firebase Project Assignment
-
-1) _Firebase App._  Create a Firebase project and within this project, add one or more of the following: iOS app, Android app, Web app, Unity app.
-1) _Firebase Authentication._ Extend your Firebase app(s) so that it uses Firebase authentication.
-1) _Cloud Firestore._ Extend your Firebase app(s) to use Cloud Firestore in some way.
-1) _App._ Continue to extend and improve your app(s) throughout the remainder of the semester.
+In all cases, you must maintain source code in a repository that I can access,
+and your progress report emails need to reference changes to the files and folders in your repository that demonstrate continuous progress.
 
 ## Progress Reports
 
