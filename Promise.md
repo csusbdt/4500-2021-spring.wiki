@@ -114,3 +114,15 @@ console.log("8");
 </script>
 ~~~
 
+Took me 2 tries to get this one.
+I guessed that the then function would immediately run the function passed into it
+because the resolve function already ran.
+But it turns out that calling resolve results in the same behavior as the timeout code,
+namely that the value passed to resolve is held in memory until the current execution thread ends.
+After the thread ends, the function passed into then is called with the value.
+
+I agree that code written with Promises is pretty to look at but I find it much easier to reason
+about old-fashioned code that uses callbacks.  But I'm going to keep using Promises and
+async/await syntax.  In time I expect that my code reading speed will increase as I start
+to remember the details of what happens when.
+
