@@ -24,7 +24,7 @@ const promise = new Promise(function(resolve, reject) {
 promise.then(result => console.log(result));
 ~~~
 
-Here's an exercise:
+Here's an exercise.
 
 ~~~
 <script>
@@ -33,23 +33,32 @@ console.log("1");
 
 const promise = new Promise(function(resolve, reject) {
     console.log("2");
-    setTimeout( 
+    setTimeout(
         function() {
             console.log("3");
             resolve("4");
-        },   
+            console.log("5");
+        },
         1000
     );
-    console.log("5");
-});  
-  
-console.log("6");
-  
-promise.then(result => {
-    console.log("7");
-    console.log(result);
+    console.log("6");
 });
-  
-console.log("8");
+
+console.log("7");
+
+promise.then(result => {
+    console.log("8");
+    console.log(result);
+    console.log("9");
+});
+
+console.log("10");
 </script>
+~~~
+
+The above challenge took me 4 tries to get right.
+Here is what I learned from the experiment:
+
+~~~
+
 ~~~
