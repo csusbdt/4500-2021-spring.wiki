@@ -119,7 +119,7 @@ I guessed that the then function would immediately run the function passed into 
 because the resolve function already ran.
 But it turns out that calling resolve results in the same behavior as the timeout code,
 namely that the value passed to resolve is held in memory until the current execution thread ends.
-After the thread ends, the function passed into then is called with the value.
+After the thread ends, the function passed into then is called with the value passed to resolve.
 
 I agree that code written with Promises is pretty to look at and avoid callback hell 
 but I find it much easier to reason about old-fashioned code that uses callbacks.
