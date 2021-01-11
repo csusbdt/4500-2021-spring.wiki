@@ -87,3 +87,30 @@ promise.then(function(result) {
 console.log("10");
 </script>
 ~~~
+
+Now, I challenge myself with a new problem:
+Remove the call to timeout and try to renumber.
+
+~~~
+<script>
+// renumber to print in the correct order
+console.log("1");
+
+const promise = new Promise(function(resolve, reject) {
+    console.log("2");
+    resolve("3");
+    console.log("4");
+});
+
+console.log("5");
+
+promise.then(function(result) {
+    console.log("6");
+    console.log(result);
+    console.log("7");
+});
+
+console.log("8");
+</script>
+~~~
+
