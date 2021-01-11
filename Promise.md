@@ -46,7 +46,7 @@ const promise = new Promise(function(resolve, reject) {
 
 console.log("7");
 
-promise.then(result => {
+promise.then(function(result) {
     console.log("8");
     console.log(result);
     console.log("9");
@@ -60,5 +60,30 @@ The above challenge took me 4 tries to get right.
 Here is what I learned from the experiment:
 
 ~~~
+<script>
+console.log("1");
 
+const promise = new Promise(function(resolve, reject) { /*  The function passed into    */
+    console.log("2");                                   /*  the Promise constructor     */
+    setTimeout(                                         /*  is called when the Promise  */
+        function() {                                    /*  constructor runs.           */
+            console.log("3");
+            resolve("4");      /*  Calling resolve stores the value passed into it with code  */
+            console.log("5");  /*  that is scheduled to call the function passed into the     */ 
+        },                     /*  then function after the current execution thread stops.    */
+        1000
+    );
+    console.log("6");
+});
+
+console.log("7");
+
+promise.then(function(result) {
+    console.log("8");
+    console.log(result);
+    console.log("9");
+});
+
+console.log("10");
+</script>
 ~~~
