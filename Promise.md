@@ -23,3 +23,33 @@ const promise = new Promise(function(resolve, reject) {
 
 promise.then(result => console.log(result));
 ~~~
+
+Here's an exercise:
+
+~~~
+<script>
+// renumber to print in the correct order
+console.log("1");
+
+const promise = new Promise(function(resolve, reject) {
+    console.log("2");
+    setTimeout( 
+        function() {
+            console.log("3");
+            resolve("4");
+        },   
+        1000
+    );
+    console.log("5");
+});  
+  
+console.log("6");
+  
+promise.then(result => {
+    console.log("7");
+    console.log(result);
+});
+  
+console.log("8");
+</script>
+~~~
