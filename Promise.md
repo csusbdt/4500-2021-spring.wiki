@@ -121,8 +121,8 @@ But it turns out that calling resolve results in the same behavior as the timeou
 namely that the value passed to resolve is held in memory until the current execution thread ends.
 After the thread ends, the function passed into then is called with the value.
 
-I agree that code written with Promises is pretty to look at but I find it much easier to reason
-about old-fashioned code that uses callbacks.  But I'm going to keep using Promises and
-async/await syntax.  In time I expect that my code reading speed will increase as I start
-to remember the details of what happens when.
-
+I agree that code written with Promises is pretty to look at and avoid callback hell 
+but I find it much easier to reason about old-fashioned code that uses callbacks.  
+However I'm going to keep using Promises and async/await syntax. 
+Over time, I expect that my code reading speed will increase when I start to remember
+the details of what happens when.
