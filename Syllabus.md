@@ -46,12 +46,12 @@ __Video game with cloud-based game saves (example project)__
 
 Here are some other examples of projects:
 
-* Partial implementation of a single-player video game that does not make use of the internet.
-* A Web app or mobile app to support a business.
-* Research and experimentation to help with an app you are responsible for at work.
-* Research and experimentation with technologies you find interesting, such as progressive web apps, virtual reality, React, Node.js, Laravel, Heroku, Facebook, etc.
-* A multi-platform demonstration that lets users interact with application state from a web browser and from an Android or iOS app.
-* Experimentation with internet-connected devices other than phones and computers.
+* Build a single-player video game as a progressive web app.  (I've been working on this myself.)
+* Build a Web app or mobile app to support a business. (Like for a relative, a friend or yourself.)
+* Carry out research and experimentation to help with an app you are responsible for at work.
+* Carry out research and experimentation with technologies you find interesting, such as virtual reality, React, Node.js, Laravel, Heroku, Swift, Android, Facebook, etc.
+* Build a multi-platform app that demonstrates how users can interact with a single application state from the app running in different environments such as a web browser, Android app, iOS app, Chrome extension, etc.
+* Construct experiments to learn the basics of programming internet-connected devices other than phones and computers.
 
 Software development is a creative process. Develop your creativity by coming up with a project
 that is meaningful to you and that is realistic given your current skill level and the time you expect to have available throughout the semester.  (Software developers are notorious for underestimating the amount of time needed to complete projects.)
