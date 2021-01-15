@@ -47,6 +47,7 @@ __Video game with cloud-based game saves (example project)__
 Here are some other examples of projects:
 
 * Build a single-player video game as a progressive web app.
+* Build a single-player video game with WebAssembly.
 * Build a Web app or mobile app to support a business. (Like for a relative, a friend or yourself.)
 * Carry out research and experimentation to help with an app you are responsible for at work.
 * Carry out research and experimentation with technologies you find interesting, such as virtual reality, React, Node.js, Laravel, Heroku, Swift, Android, Facebook, etc.
