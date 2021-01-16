@@ -3,3 +3,4 @@
 
 * [Service Workers: an Introduction](https://developers.google.com/web/fundamentals/primers/service-workers)  READING
 
+* [1x and 2x displays on the web](https://www.sleeplessmedia.com/2018/12/14/optimizing-website-images-and-graphics-for-retina-displays/) READ LATER
