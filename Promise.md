@@ -1,3 +1,16 @@
+then takes two arguments, a function that is called when the promise succeeds and another when the promise fails.
+
+~~~
+promise.then(
+  function(result) {
+    console.log(result);
+  },
+  function(err) {
+    console.log(err);
+  }
+);
+~~~
+
 Here's a promise that fails 50% of the time.
 
 ~~~
