@@ -1,4 +1,4 @@
-__miscellaneous__
+__miscellaneous notes__
 
 Inside git-bash in Windows 10, i created `~/.bashrc` with the following.
 
