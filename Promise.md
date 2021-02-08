@@ -1,3 +1,5 @@
+Arrow function have _lexical scope_.  See https://wesbos.com/arrow-functions
+
 then takes two arguments, a function that is called when the promise succeeds and another when the promise fails.
 
 ~~~
